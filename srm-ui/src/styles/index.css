@@ -1,0 +1,121 @@
+/* CSS Custom Properties - Design Tokens */
+:root {
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --spacing-2xl: 48px;
+
+  --color-primary: #409EFF;
+  --color-success: #67C23A;
+  --color-warning: #E6A23C;
+  --color-danger: #F56C6C;
+  --color-info: #909399;
+
+  --color-text-primary: #303133;
+  --color-text-regular: #606266;
+  --color-text-secondary: #909399;
+  --color-border: #DCDFE6;
+  --color-bg-light: #F5F7FA;
+
+  --sidebar-width: 220px;
+  --sidebar-collapsed-width: 64px;
+  --header-height: 56px;
+
+  --font-mono: 'JetBrains Mono', 'Menlo', 'Consolas', monospace;
+}
+
+/* Reset */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: "Helvetica Neue", Helvetica, "PingFang SC", "Hiragino Sans GB",
+    "Microsoft YaHei", "微软雅黑", Arial, sans-serif;
+  font-size: 14px;
+  color: var(--color-text-primary);
+  background-color: var(--color-bg-light);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* Monospace for codes and amounts */
+.mono {
+  font-family: var(--font-mono);
+}
+
+/* Page layout */
+.page-container {
+  padding: 16px 24px;
+}
+
+/* Card spacing */
+.el-card + .el-card {
+  margin-top: var(--spacing-lg);
+}
+
+/* Table action buttons */
+.table-actions .el-button {
+  padding: 4px 8px;
+}
+
+/* Status tags */
+.status-tag-teal {
+  background-color: #e0f7f5;
+  color: #00B2A9;
+  border-color: #b2ebec;
+}
+
+/* Search form */
+.search-form {
+  background: #fff;
+  padding: var(--spacing-md);
+  border-radius: 4px;
+  margin-bottom: var(--spacing-md);
+  border: 1px solid var(--color-border);
+}
+
+/* Page header bar */
+.page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--spacing-md);
+}
+
+.page-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin: 0;
+}
+
+/* Overdue date color */
+.overdue-date {
+  color: var(--color-danger);
+  font-weight: 500;
+}
+
+/* Score progress colors */
+.score-high { color: var(--color-success); }
+.score-mid  { color: var(--color-warning); }
+.score-low  { color: var(--color-danger); }

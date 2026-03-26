@@ -1,0 +1,14 @@
+{
+  "name": "srm-platform-e2e",
+  "version": "1.0.0",
+  "description": "Playwright E2E tests for SRM Platform API",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:report": "npx playwright show-report test-results/html"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.43.0",
+    "@types/node": "^20.0.0"
+  }
+}

@@ -1,0 +1,29 @@
+# Java / Maven
+target/
+*.class
+*.jar
+*.war
+*.log
+*.iml
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node (srm-ui)
+srm-ui/node_modules/
+srm-ui/dist/
+
+# Environment
+.env
+.env.local
+
+# H2 database
+*.db
+*.mv.db
+*.trace.db

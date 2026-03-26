@@ -1,0 +1,42 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: srm-platform
+  datasource:
+    url: jdbc:h2:mem:srmdb;MODE=MySQL;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE;NON_KEYWORDS=VALUE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:db/V1__sys_tables.sql,classpath:db/V2__biz_tables.sql,classpath:db/V3__seed_data.sql
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+  jpa:
+    hibernate:
+      ddl-auto: none
+
+srm:
+  jwt:
+    secret: srm-platform-secret-key-must-be-at-least-32-characters-long
+    access-token-expiry-ms: 3600000
+    refresh-token-expiry-ms: 604800000
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+  global-config:
+    db-config:
+      logic-delete-field: deleted
+      logic-delete-value: 1
+      logic-not-delete-value: 0
+
+logging:
+  level:
+    com.srm: DEBUG
